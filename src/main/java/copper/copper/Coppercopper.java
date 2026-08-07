@@ -8,19 +8,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 // important comment test
 
-// pretend this is really important code
-
-
-/*
-
-wow
-waaw
-woaw
-
-
- */
-
-
 
 
 public class Coppercopper implements ModInitializer {
