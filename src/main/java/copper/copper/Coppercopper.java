@@ -7,6 +7,9 @@ import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 // important comment test
+
+
+
 public class Coppercopper implements ModInitializer {
 	public static final String MOD_ID = "coppercopper";
 
